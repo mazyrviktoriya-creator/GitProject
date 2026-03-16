@@ -1,0 +1,6 @@
+*.class
+*.log
+/build/
+/dist/
+Thumbs.db
+.DS_Store
